@@ -29,6 +29,12 @@ body {
     flex-direction: column;
     margin-bottom: 40px;
     margin-left: 30px;
+    opacity: 1;
+    transition: opacity 0.4s ease-in-out;
+}
+
+.quiz.fade-out {
+    opacity: 0;
 }
 
 .question {
