@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: url("assets/background.jpg") no-repeat;
+    background-size:cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Sora", sans-serif;
+}
+
+.container {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 95%;
+    height: 100vh;
+}
+
+.quiz {
+    z-index: 1;
+    width: 650px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 40px;
+    margin-left: 30px;
+}
+
+.question {
+    background-color: rgb(42, 120, 161);
+    color: white;
+    border-radius: 5px;
+    padding: 16px;
+    font-size: 28px;
+    text-align: center;
+}
+
+.options {
+    margin-top: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    justify-content: center;
+}
+
+.options button {
+    border: none;
+    color: white;
+    background-color: rgb(42, 120, 161);
+    padding: 16px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+.options button:hover {
+    background-color: rgb(14, 68, 97);
+}
+
+.main {
+    border: 3px solid red;
+    width: 100vh;
+    height: 100vh;
+}
+
+.house {
+    z-index: 0;
+    width: 40%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.house img {
+    height: 85vh;
+    width: auto;
+    object-fit: contain;
+}
