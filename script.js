@@ -17,6 +17,21 @@ const questions = [
         question: "I can't live without ___",
         options: ["Advil", "Vicodin", "Tylenol", "Placebos"],
         correct:1
+    },
+    {
+        question: "Which clinic do I work in?",
+        options: ["Princeton-Plainboro Teaching Hospital", "Bharatpur Hospital", "Chitwan Medical College", "Valmiki Infirmary"],
+        correct: 0
+    },
+    {
+        question: "Who is my bestfriend? (Tho hes in Oncology)",
+        options: ["Cuddy", "Stacy", "Wilson", "Cameroon"],
+        correct: 2
+    },
+    {
+        question: "Who do i flirt the most with?",
+        options: ["Cuddy", "Stacy", "Amber", "Cameroon"],
+        correct: 0
     }
 ]
 
@@ -61,5 +76,17 @@ function loadQuestion() {
         quizContainer.classList.remove("fade-out")
     }, 400)
 }
+
+document.addEventListener("keydown", function(event){
+    const keyIndex = parseInt(event.key) - 1
+
+    if (keyIndex >= 0 && keyIndex < options.length) {
+        const targetButton = options[keyIndex]
+
+        if (!targetButton.disabled) {
+            targetButton.click()
+        }
+    }
+})
 
 window.onload = loadQuestion
