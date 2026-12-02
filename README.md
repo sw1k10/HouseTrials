@@ -38,3 +38,11 @@ I really enjoyed **House, M.D.** so here are some peak references from the show.
 
 ## Showcase
 <img src="assets/example.png" alt="HouseTrial Example">
+
+## Ai Usage
+
+I used AI while debugging abt the transitions after each question.
+
+## Disclaimer
+
+This is a fanmade project and has no affiliation to the series "House"
