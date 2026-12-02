@@ -77,6 +77,8 @@ function loadQuestion() {
     }, 400)
 }
 
+window.onload = loadQuestion
+
 document.addEventListener("keydown", function(event){
     const keyIndex = parseInt(event.key) - 1
 
@@ -89,4 +91,3 @@ document.addEventListener("keydown", function(event){
     }
 })
 
-window.onload = loadQuestion
